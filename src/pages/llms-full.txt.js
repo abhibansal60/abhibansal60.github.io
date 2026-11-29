@@ -27,7 +27,7 @@ export async function GET() {
     '## Systems built at Morgan Stanley (internal, described only)',
     ...highlights.map((h) => `- ${h.name}: ${h.summary}${h.url ? ` ${h.url}` : ""}`),
     '',
-    '## Open source projects',
+    '## Projects',
     ...projects.map((p) => `- ${p.name} (${p.url}): ${p.description}`),
     '',
     '## Skills',

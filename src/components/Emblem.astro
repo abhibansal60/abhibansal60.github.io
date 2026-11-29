@@ -36,15 +36,6 @@ const { name } = Astro.props;
       <path class="line faint" d="M60 34h32M60 42h24M60 50h28" />
     </g>
   )}
-  {name === 'awesome-copilot-toolkit' && (
-    <g>
-      <rect class="ink" x="16" y="46" width="88" height="20" rx="2" />
-      <rect class="ink" x="26" y="26" width="18" height="24" rx="1" />
-      <rect class="ink" x="51" y="26" width="18" height="24" rx="1" />
-      <rect class="ink" x="76" y="12" width="18" height="24" rx="1" />
-      <rect class="lamp" x="76" y="12" width="18" height="5" />
-    </g>
-  )}
   {name === 'macify' && (
     <g>
       <rect class="ink" x="12" y="14" width="68" height="48" rx="6" />
@@ -104,7 +95,7 @@ const { name } = Astro.props;
       <path class="cut" d="M72 27v10M78 24v16M84 29v6" />
     </g>
   )}
-  {!['tidy', 'iphone-backup-linux', 'ai-workbench', 'awesome-copilot-toolkit', 'macify', 'explore-mullana', 'post-reviewer', 'why-slow', 'mullana-committee-tracker', 'free-island'].includes(name) && (
+  {!['tidy', 'iphone-backup-linux', 'ai-workbench', 'macify', 'explore-mullana', 'post-reviewer', 'why-slow', 'mullana-committee-tracker', 'free-island'].includes(name) && (
     <g>
       <circle class="ink" cx="60" cy="40" r="20" />
       <path class="line" d="M60 14v6M60 60v6M34 40h6M80 40h6" />

@@ -148,7 +148,7 @@ const TOOLS: Record<string, { description: string; text: () => string }> = {
   get_career_timeline: { description: "Abhinav's career from 2013 to 2026, with the main results of each era.", text: () => sections.timeline },
   get_systems_built: { description: 'Systems Abhinav built at Morgan Stanley, including the patent (described only; they are internal).', text: () => sections.built },
   get_leaks_fixed: { description: 'The engineering problems Abhinav fixes, how, and the proof for each.', text: () => sections.leaks },
-  list_projects: { description: "Abhinav's open source projects with links.", text: () => sections.projects },
+  list_projects: { description: "Abhinav's projects with links.", text: () => sections.projects },
   get_talk_topics: { description: 'Talks Abhinav has given and the topics Abhinav offers.', text: () => sections.talks },
   get_contact: { description: 'How to contact Abhinav.', text: () => sections.contact },
 };
