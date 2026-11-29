@@ -57,9 +57,9 @@ const latest = (await getPosts())[0];
     </div>
   </section>
 
-  <section class="featured" aria-label="Open source">
+  <section class="featured" aria-label="Featured projects">
     <div class="pane">
-      <span class="pane-title">open source</span>
+      <span class="pane-title">featured projects</span>
       <ul class="project-list">
         {projects.filter((p) => p.featured).slice(0, 2).map((p) => (
           <li>

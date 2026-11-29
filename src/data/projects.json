@@ -16,6 +16,21 @@
     "url": "https://abhibansal.dev/free-island/"
   },
   {
+    "name": "tideline",
+    "kind": "android app",
+    "featured": true,
+    "description": "An on-device timeline of app installs, updates and removals on your Android phone. See when your phone received a security patch or an app gained access to your camera.",
+    "highlights": [
+      "With Usage access enabled, see screen time by app and how the battery level changed while the screen was off overnight",
+      "History stays on your phone. Tideline has no account, ads or internet permission."
+    ],
+    "keywords": [
+      "Android",
+      "Privacy"
+    ],
+    "url": "https://play.google.com/store/apps/details?id=dev.abhibansal.tideline"
+  },
+  {
     "name": "tidy",
     "kind": "python package",
     "featured": true,
@@ -111,18 +126,6 @@
     "url": "https://github.com/abhibansal60/ai-workbench"
   },
   {
-    "name": "awesome-copilot-toolkit",
-    "kind": "vs code extension",
-    "featured": true,
-    "description": "A VS Code extension to browse and install custom instructions, prompts and chat modes from the github/awesome-copilot repository without leaving the editor.",
-    "keywords": [
-      "TypeScript",
-      "VS Code",
-      "Copilot"
-    ],
-    "url": "https://github.com/abhibansal60/awesome-copilot-toolkit"
-  },
-  {
     "name": "macify",
     "kind": "shell script",
     "description": "Makes Ubuntu GNOME look like macOS in one command, with a one-command revert.",
@@ -137,7 +140,7 @@
     "kind": "web app",
     "description": "Does this company sponsor work visas? Search the UK Home Office register of licensed sponsors and US H-1B approvals by company name, in a browser or from one standard-library Python file. Rebuilt daily from the official data.",
     "highlights": [
-      "127,606 UK sponsors and 27,146 US H-1B employers, searchable on a phone",
+      "Look up a UK employer’s licensed visa routes or see how many H-1B petitions were approved for a US employer",
       "Feeds my job-search pipeline: a JD that says nothing about visas now gets checked against the register"
     ],
     "keywords": [
