@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+const policy = "Tapeless privacy policy\n8 December 2026\n\nTapeless is an AR ruler and tape measure for Android, made by The Town Labs HQ. It has no account, ads, analytics or tracking, and it does not have the INTERNET permission, so the app itself cannot send anything off your phone.\n\nCamera\nTapeless uses the camera only while the Measure screen is open, to find surfaces and place measuring points. Camera frames are processed on your phone and are not saved or sent anywhere, except when you take a photo yourself (see Photos).\n\nGoogle Play Services for AR\nTapeless runs on Google Play Services for AR (ARCore), which is provided by Google and governed by the Google Privacy Policy (https://policies.google.com/privacy). ARCore processes camera and motion data on your phone to track the scene. Google's handling of that data is described at https://support.google.com/ar?p=how-google-play-services-for-ar-handles-your-data.\n\nMotion sensors\nThe Level screen reads the phone's gravity sensor to show angles. Readings are used on screen and are not stored.\n\nPhotos\nThe shutter button saves a photo of the camera view with your measurements to the Pictures/Tapeless folder on your phone and opens Android's share sheet. The photo goes to another app only if you pick one. On Android 8 and 9, Tapeless asks for storage access the first time you save, and uses it only to save these photos. You can delete the photos in your gallery or files app.\n\nClipboard\nA long press on a length copies that length to the clipboard. Nothing else is copied.\n\nWhat Tapeless stores\nTapeless stores one setting on your phone: your choice of centimetres or inches. Measurements are kept in memory and are gone when you close the app. Uninstalling Tapeless deletes its setting.\n\nCrash reports\nTapeless contains no crash-reporting code. If you have allowed your phone to share usage and diagnostics with Google, Google Play may send the developer anonymous crash and performance statistics through Play Console. You can change this in your phone's Google settings.\n\nChildren\nTapeless is a general-audience tool and does not knowingly collect personal information from anyone, including children.\n\nContact and changes\nFor privacy questions, email abhibansal60@gmail.com. The source code is public at https://github.com/abhibansal60/tapeless. This policy describes the current version of Tapeless. Changes will be posted on this page with a new date.\n";
+const blocks = policy.trim().split('\n\n');
+const [title, date] = blocks[0].split('\n');
+---
+
+<Base title="Tapeless privacy policy" description="How Tapeless, the AR ruler and tape measure, handles your camera, photos and data.">
+  <article class="prose">
+    <h1>{title}</h1>
+    <p class="meta">Last updated {date}.</p>
+    {blocks.slice(1).map((block) => {
+      const [heading, ...body] = block.split('\n');
+      return body.length ? <section><h2>{heading}</h2><p>{body.join(' ')}</p></section> : <p>{heading}</p>;
+    })}
+  </article>
+</Base>
