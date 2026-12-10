@@ -1,0 +1,85 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const shots = [
+  ['01-measure', 'Two connected lines on a floor, labelled 1.62 m and 94.5 cm, with a total of 2.57 m'],
+  ['02-level', 'The bubble level with the phone lying flat, reading X 0.0 degrees and Y 0.6 degrees'],
+  ['03-horizon', 'The level with the phone on its edge: a horizon line tilted at minus 2.4 degrees'],
+];
+---
+
+<Base title="Tapeless" description="Tapeless is a free AR tape measure and ruler for Android. No ads, no account, and no internet permission of its own.">
+  <header class="hero">
+    <img class="icon" src="/media/tapeless/icon.webp" width="96" height="96" alt="" />
+    <h1>Tapeless</h1>
+    <p class="lede">A tape measure in your camera: no ads, no account, and no internet permission of its own.</p>
+    <p class="prose">Point your phone, tap + at one end, move to the other end and tap + again. Tapeless shows the length right on the screen. It needs an Android 8 or later phone that supports Google Play Services for AR (ARCore).</p>
+    <ul class="button-row">
+      <li><a class="button primary" href="https://play.google.com/store/apps/details?id=dev.abhibansal.tapeless">Get it on Google Play</a></li>
+      <li><a class="button" href="https://github.com/abhibansal60/tapeless">Source on GitHub</a></li>
+      <li><a class="button" href="/tapeless/privacy/">Privacy policy</a></li>
+    </ul>
+  </header>
+
+  <ul class="shots">
+    {shots.map(([file, alt]) => (
+      <li><img src={`/media/tapeless/${file}.webp`} width="480" height="960" alt={alt} loading="lazy" /></li>
+    ))}
+  </ul>
+
+  <div class="features">
+    <section class="pane">
+      <h2>What it does</h2>
+      <ul>
+        <li>Measure the distance between any two points</li>
+        <li>Chain points to measure along a shelf or around a room, with each side and the total</li>
+        <li>Snaps to points you already placed, so lines connect cleanly</li>
+        <li>Bubble level when the phone lies flat, horizon line when it stands on its edge</li>
+        <li>Centimetres or inches, picked from your country, with a one-tap toggle</li>
+        <li>Save and share a photo of your measurements in one tap</li>
+      </ul>
+    </section>
+    <section class="pane">
+      <h2>Free and open source</h2>
+      <ul>
+        <li>No ads, no in-app purchases, no account</li>
+        <li>No internet permission of its own. ARCore, the Google service it measures with, sends Google some usage data; the <a href="/tapeless/privacy/">privacy policy</a> has the details.</li>
+        <li>Camera frames are processed on the phone and not saved, unless you take a photo</li>
+        <li>Open source under the MIT licence</li>
+      </ul>
+    </section>
+  </div>
+
+  <section class="prose note">
+    <h2>How I built it</h2>
+    <p>Tapeless is Kotlin with plain Android Views and ARCore, with no 3D engine. The reticle aims with ARCore's depth data first and falls back to detected planes. The level never uses the camera: it pauses the AR session and reads the gravity sensor.</p>
+  </section>
+
+  <p class="muted note">AR measurements are estimates. Expect about 1 to 2 cm of error at 1 m, more at longer distances or in dim light. For cutting wood or ordering a sofa, check with a real tape.</p>
+</Base>
+
+<style>
+  .hero { max-width: var(--measure); }
+  .icon { display: block; width: 4rem; height: 4rem; border-radius: 1rem; margin-bottom: 1.25rem; }
+  .lede { font-size: 1.25rem; }
+  .hero .button-row { margin-top: 1.5rem; }
+  .shots {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+    gap: 1.25rem;
+    margin: 3.5rem 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .shots img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+  .features {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr));
+    gap: 2.5rem;
+    margin-top: 3.5rem;
+  }
+  .features ul { padding-left: 1.1rem; margin: 0; }
+  .features li { margin-bottom: 0.4rem; }
+  .features li::marker { color: var(--signal); }
+  .note { margin-top: 3rem; max-width: var(--measure); }
+</style>
