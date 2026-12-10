@@ -13,6 +13,7 @@ const pages: [string, string | RegExp][] = [
   ['/colophon/', 'Colophon'],
   ['/privacy/', 'Privacy'],
   ['/free-island/', 'Free Island'],
+  ['/tapeless/', 'Tapeless'],
   ['/cv/', resume.basics.name],
 ];
 

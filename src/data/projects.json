@@ -31,6 +31,22 @@
     "url": "https://play.google.com/store/apps/details?id=dev.abhibansal.tideline"
   },
   {
+    "name": "tapeless",
+    "kind": "android app",
+    "featured": true,
+    "description": "A free AR tape measure and ruler for Android. Point the camera, tap + at each end, and read the length on screen. Chain points to measure along a shelf or around a room, or use the bubble level.",
+    "highlights": [
+      "No ads, no in-app purchases, no account, and no internet permission of its own",
+      "Built on ARCore with Android Views: no 3D engine, and the level runs on the gravity sensor alone"
+    ],
+    "keywords": [
+      "Android",
+      "Kotlin",
+      "ARCore"
+    ],
+    "url": "https://abhibansal.dev/tapeless/"
+  },
+  {
     "name": "tidy",
     "kind": "python package",
     "featured": true,
